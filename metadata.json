@@ -1,0 +1,8 @@
+{
+  "name": "Remix Welcome to 2K27",
+  "description": "A cinematic interactive 3D New Year 2027 experience featuring fireworks, inspirational quotes, a 3D clock, and personalized shareable greetings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
