@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import gsap from 'gsap';
 import {
   ChevronLeft,
@@ -811,6 +812,9 @@ export default function App() {
           {toast}
         </div>
       )}
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
